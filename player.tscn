@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://u7rekokmmgrc"]
+
+[ext_resource type="Script" uid="uid://du0pgm467r0pd" path="res://player.gd" id="1_4flbx"]
+[ext_resource type="SpriteFrames" uid="uid://fjfc8wqehraw" path="res://bigMarioFrames.tres" id="2_onrkg"]
+[ext_resource type="SpriteFrames" uid="uid://btnbiar81h6i8" path="res://miniMarioFrames.tres" id="3_i3pqv"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_lcr1j"]
+size = Vector2(30, 40)
+
+[node name="player" type="CharacterBody2D" unique_id=1773736144]
+script = ExtResource("1_4flbx")
+big_frames = ExtResource("2_onrkg")
+mini_frames = ExtResource("3_i3pqv")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=329271232]
+shape = SubResource("RectangleShape2D_lcr1j")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=796746566]
+position = Vector2(0, -14)
+scale = Vector2(2.15, 2.15)
+sprite_frames = ExtResource("2_onrkg")
+animation = &"wall_jump"

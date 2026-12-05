@@ -1,0 +1,26 @@
+[gd_scene format=3 uid="uid://yvf6nl2fnqun"]
+
+[ext_resource type="Script" uid="uid://i7vop68dmerl" path="res://mushroom.gd" id="1_gvsd5"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_lcr1j"]
+size = Vector2(40, 40)
+
+[node name="mushroom" type="Area2D" unique_id=948429989]
+script = ExtResource("1_gvsd5")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=410381584]
+shape = SubResource("RectangleShape2D_lcr1j")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1464878440]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -20.0
+offset_right = 20.0
+offset_bottom = 20.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.58431375, 0.3882353, 0.9098039, 1)

@@ -1,0 +1,41 @@
+[gd_scene format=3 uid="uid://d11f2rlw1b6u8"]
+
+[ext_resource type="Script" uid="uid://c65pvjxm5x1xg" path="res://enemy.gd" id="1_7k104"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_lcr1j"]
+size = Vector2(40, 40)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ktsrf"]
+size = Vector2(42, 42)
+
+[node name="enemy" type="CharacterBody2D" unique_id=23323154]
+collision_layer = 2
+collision_mask = 4
+script = ExtResource("1_7k104")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=545221645]
+shape = SubResource("RectangleShape2D_lcr1j")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=109239544]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -20.0
+offset_right = 20.0
+offset_bottom = 20.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(1, 0, 0, 1)
+
+[node name="EdgeCheck" type="RayCast2D" parent="." unique_id=229541921]
+position = Vector2(24, 0)
+target_position = Vector2(0, 30)
+collision_mask = 4
+
+[node name="Hurtbox" type="Area2D" parent="." unique_id=126258927]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Hurtbox" unique_id=600511856]
+shape = SubResource("RectangleShape2D_ktsrf")

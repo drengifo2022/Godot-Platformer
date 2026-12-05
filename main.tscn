@@ -1,0 +1,114 @@
+[gd_scene format=3 uid="uid://cvscek11imncv"]
+
+[ext_resource type="PackedScene" uid="uid://dids7173c7jji" path="res://ground.tscn" id="1_0xm2m"]
+[ext_resource type="Script" uid="uid://cb4p8486avhgy" path="res://camera_2d.gd" id="1_h2yge"]
+[ext_resource type="PackedScene" uid="uid://cgc824a3is5a2" path="res://player_iteration_1.tscn" id="2_272bh"]
+[ext_resource type="PackedScene" uid="uid://cb1xfrxqojlyj" path="res://coin.tscn" id="4_1bvp3"]
+[ext_resource type="PackedScene" uid="uid://bhdnib1fgd3ng" path="res://spike.tscn" id="5_lquwl"]
+[ext_resource type="PackedScene" uid="uid://d11f2rlw1b6u8" path="res://enemy.tscn" id="7_5vw27"]
+[ext_resource type="Texture2D" uid="uid://c3cmdsdl2s3ob" path="res://background.jpg" id="7_272bh"]
+[ext_resource type="PackedScene" uid="uid://ciiwm5ms0j5ag" path="res://moving_platform.tscn" id="8_5vw27"]
+
+[node name="Main" type="Node2D" unique_id=1151447876]
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1848011359]
+position = Vector2(1, -59)
+position_smoothing_enabled = true
+script = ExtResource("1_h2yge")
+
+[node name="player_iteration_1" parent="." unique_id=1579042204 instance=ExtResource("2_272bh")]
+position = Vector2(110, -38)
+
+[node name="Ground" parent="." unique_id=1256937586 instance=ExtResource("1_0xm2m")]
+position = Vector2(-214, 165)
+
+[node name="Ground2" parent="." unique_id=1740916151 instance=ExtResource("1_0xm2m")]
+position = Vector2(141.00003, 125)
+scale = Vector2(0.66, 1)
+
+[node name="Ground3" parent="." unique_id=1355181714 instance=ExtResource("1_0xm2m")]
+position = Vector2(334.00003, 83)
+scale = Vector2(0.3, 1)
+
+[node name="Ground4" parent="." unique_id=1331376512 instance=ExtResource("1_0xm2m")]
+position = Vector2(876, 80)
+scale = Vector2(1.9, 1)
+
+[node name="Ground5" parent="." unique_id=1822806641 instance=ExtResource("1_0xm2m")]
+position = Vector2(449, 124)
+scale = Vector2(0.36, 1)
+
+[node name="Ground6" parent="." unique_id=455950989 instance=ExtResource("1_0xm2m")]
+position = Vector2(-629, 220)
+
+[node name="HUD" type="CanvasLayer" parent="." unique_id=1402869412]
+
+[node name="CoinLabel" type="Label" parent="HUD" unique_id=750681204]
+offset_left = 20.0
+offset_top = 20.0
+offset_right = 81.0
+offset_bottom = 43.0
+text = "Coins: 0"
+
+[node name="HealthLabel" type="Label" parent="HUD" unique_id=2063494842]
+offset_left = 20.0
+offset_top = 50.0
+offset_right = 90.0
+offset_bottom = 73.0
+text = "Health: 0"
+
+[node name="Coin" parent="." unique_id=305540228 instance=ExtResource("4_1bvp3")]
+position = Vector2(169, 66)
+
+[node name="Coin2" parent="." unique_id=1344700747 instance=ExtResource("4_1bvp3")]
+position = Vector2(-134, 110)
+
+[node name="Coin3" parent="." unique_id=775750522 instance=ExtResource("4_1bvp3")]
+position = Vector2(754, -201)
+
+[node name="Spike" parent="." unique_id=1076293334 instance=ExtResource("5_lquwl")]
+position = Vector2(395, 102)
+monitoring = true
+
+[node name="Spike2" parent="." unique_id=1817851471 instance=ExtResource("5_lquwl")]
+position = Vector2(438, 102)
+monitoring = true
+
+[node name="Ground7" parent="." unique_id=612070047 instance=ExtResource("1_0xm2m")]
+position = Vector2(1288, -142)
+scale = Vector2(0.12, 9.91)
+
+[node name="Ground8" parent="." unique_id=1548551605 instance=ExtResource("1_0xm2m")]
+position = Vector2(1099, -54)
+scale = Vector2(0.37, 1)
+
+[node name="Ground9" parent="." unique_id=475921247 instance=ExtResource("1_0xm2m")]
+position = Vector2(839.00006, -129)
+scale = Vector2(0.58, 1)
+
+[node name="Background" type="CanvasLayer" parent="." unique_id=754597806]
+layer = -1
+visible = false
+
+[node name="TextureRect" type="TextureRect" parent="Background" unique_id=1371124439]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("7_272bh")
+stretch_mode = 1
+
+[node name="enemy" parent="." unique_id=23323154 instance=ExtResource("7_5vw27")]
+position = Vector2(689, 22)
+
+[node name="enemy2" parent="." unique_id=1521694694 instance=ExtResource("7_5vw27")]
+position = Vector2(852, -203)
+
+[node name="MovingPlatform" parent="." unique_id=814662702 instance=ExtResource("8_5vw27")]
+position = Vector2(1025, -269)
+scale = Vector2(3.74, 1)
+move_offset = Vector2(100, 0)
+
+[node name="enemy3" parent="." unique_id=1972100022 instance=ExtResource("7_5vw27")]
+position = Vector2(-252, 111)
